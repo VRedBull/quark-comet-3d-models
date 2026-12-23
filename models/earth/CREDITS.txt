@@ -1,0 +1,5 @@
+earth
+
+Surface texture: Solar System Scope (https://www.solarsystemscope.com/textures/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), based on NASA imagery. Night lights and clouds from the same set.
+
+The .blend file is the master: it keeps the full materials and, for the heart, the baked heartbeat (shape-key animation, 2 beats at 60 bpm, loops). The .glb is for other apps; procedural materials and the cut-away clipping are simplified or lost there.

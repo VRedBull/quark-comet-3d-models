@@ -1,0 +1,5 @@
+heart_beating
+
+Modified from Browne, Kristen, and Heidi Schlehlein. 2024. 3D Reference Organ for Heart, Male v1.3 (https://doi.org/10.48539/HBM564.WKNG.249) and 3D Reference Organ for Blood Vasculature, Male v1.3 (https://doi.org/10.48539/HBM473.XTPP.725), Human Reference Atlas, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Based on the Visible Human Male (U.S. National Library of Medicine). Changes: rebuilt muscle wall at measured thickness, cut-away version, beating motion (shape keys), materials.
+
+The .blend file is the master: it keeps the full materials and, for the heart, the baked heartbeat (shape-key animation, 2 beats at 60 bpm, loops). The .glb is for other apps; procedural materials and the cut-away clipping are simplified or lost there.
